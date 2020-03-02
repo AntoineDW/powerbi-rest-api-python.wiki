@@ -125,3 +125,4 @@ pbirest.delete_dataset(workspace_id, dataset_id)
 ```
 pbirest.refresh_dataset(workspace_id, dataset_id, notify_option = "NoNotification")
 ```
+The `notify_option` parameter must be either `MailOnCompletion`, `MailOnFailure` or `NoNotification`

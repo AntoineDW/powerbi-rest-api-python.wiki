@@ -126,3 +126,13 @@ pbirest.delete_dataset(workspace_id, dataset_id)
 pbirest.refresh_dataset(workspace_id, dataset_id, notify_option = "NoNotification")
 ```
 The `notify_option` parameter must be either `MailOnCompletion`, `MailOnFailure` or `NoNotification`
+
+## Admin
+
+### Get audit logs
+```
+pbirest.get_audit_logs(start_date, end_date, activity = None, user_id = None)
+```
+The `start_date` and `end_date` parameters must match the following pattern: `YYYY-MM-DD HH:MM:SS`
+
+Here's a [list](https://docs.microsoft.com/fr-fr/power-bi/service-admin-auditing#operations-available-in-the-audit-and-activity-logs) of all the values the `activity` parameter can take
